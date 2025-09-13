@@ -1,5 +1,4 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -9,5 +8,10 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <div className="container mx-auto p-4">
+      <h1 className="text-3xl font-bold text-center">Welcome to Travel Application</h1>
+      <p className="text-center mt-4">Your journey starts here!</p>
+    </div>
+  );
 }
